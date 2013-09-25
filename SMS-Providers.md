@@ -10,7 +10,7 @@ International renowned SMS provider ([homepage](http://www.clickatell.com)).<br>
 ### Unified Messaging Systems (UMS)
 Norwegian SMS provider ([homepage](http://www.umsalert.com/group-alert)).<br>
 **Type id**: `RescueMe\SMS\UMS`<br>
-**Service type used**: `HTML/GET`<br>
+**Service type used**: `SOAP/WDSL`<br>
 
 **HOWTO**: [Configure UMS as SMS provider](Configure-UMS-as-SMS-Provider).
 
