@@ -13,4 +13,6 @@ Then,
 4. Enter credentials collected above
 6. Click `Save`
 
-**NOTE**: UMS does not support callback URLs. Instead RescueMe requests SMS delivery status from UMS on every time you refresh `admin/missing/list`.
+**NOTE**: UMS does not support callback URLs. 
+
+Instead RescueMe requests SMS delivery status from UMS on every time you refresh `admin/missing/list`.
