@@ -1,6 +1,6 @@
 Following SMS providers are supported. 
 
-### [Clickatell](wiki/Configure-Clickatell-as-SMS-Provider)
+### [Clickatell](Configure-Clickatell-as-SMS-Provider)
 International renowned SMS provider ([homepage](http://www.clickatell.com)).<br>
 **Type id**: RescueMe\SMS\Clickatell.<br>
 **Service type used**: HTML/GET.<br>
