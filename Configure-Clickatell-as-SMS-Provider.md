@@ -1,4 +1,6 @@
-Before you use Clickatell as a SMS provider for RescueMe, you need a valid account. You need to collect following parameters before you can proceed:
+**NOTE**: Before you use Clickatell as a SMS provider for RescueMe, you need a valid account. 
+
+You need following parameters before you can proceed:
 
 * Clickatell `API ID` (use [Clickatell API Management Console](https://central.clickatell.com/api/manage))
 * Clickatell account `username`
