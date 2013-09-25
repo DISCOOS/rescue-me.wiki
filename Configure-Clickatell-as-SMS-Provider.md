@@ -1,8 +1,8 @@
 Before you use Clickatell as a SMS provider for RescueMe, you need a valid account. You need to collect following parameters before you can proceed:
 
-* Clickatell API ID (use [Clickatell API Management Console](https://central.clickatell.com/api/manage))
-* Clickatell account username
-* Clickatell account password
+* Clickatell `API ID` (use [Clickatell API Management Console](https://central.clickatell.com/api/manage))
+* Clickatell account `username`
+* Clickatell account `password`
 
 Then,
 
@@ -26,5 +26,4 @@ This allows Clickatell to update RescueMe with SMS delivery status.
 ###Customize Sender ID
 
 Clickatell [supports custom Sender ID](http://www.clickatell.com/help-support/developer-apis/sender-id-guide/), but it usually requires a manual approvement process unless you use same number that you used to activated you Clickatell account with. Use [this page](https://central.clickatell.com/account/sender-id/#) to manage custom Sender IDs.
-
 
