@@ -12,9 +12,9 @@ Then,
 2. Goto System -> Setup
 3. Click `dropdown button` beside `Edit` on line `Rescue\SMS\Provider`
 4. Select option `Rescue\SMS\Clickatell`
-4. Enter credentials collected above
-5. Copy `callback url`
-6. Click `Save`
+5. Enter credentials collected above
+6. Copy `callback url`
+7. Click `Save`
 
 ###Clickatell Callback URL
 
