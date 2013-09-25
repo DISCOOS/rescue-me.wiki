@@ -1,10 +1,10 @@
 Following SMS providers are supported. 
 
-### [Clickatell](Configure-Clickatell-as-SMS-Provider)
+### Clickatell
 International renowned SMS provider ([homepage](http://www.clickatell.com)).<br>
 **Type id**: RescueMe\SMS\Clickatell.<br>
 **Service type used**: HTML/GET.<br>
-**HOWTO**: Configuration
+[Clickatell configuration](Configure-Clickatell-as-SMS-Provider).
 
 ### Unified Messaging Systems (UMS)
 Norwegian SMS provider ([homepage](http://www.umsalert.com/group-alert)).<br>
