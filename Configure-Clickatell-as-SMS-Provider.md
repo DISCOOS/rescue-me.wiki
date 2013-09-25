@@ -1,4 +1,4 @@
-**NOTE**: Before you use [Clickatell](http://www.clickatell.com) as a SMS provider for RescueMe, you [need a valid account](https://www.clickatell.com/register/). 
+**NOTE**: Before you can use [Clickatell](http://www.clickatell.com) as a SMS provider for RescueMe, you [need a valid account](https://www.clickatell.com/register/). 
 
 You need following parameters before you can proceed:
 
