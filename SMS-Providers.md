@@ -16,4 +16,4 @@ Norwegian SMS provider ([homepage](http://www.umsalert.com/group-alert)).<br>
 Norwegian SMS provider ([homepage](http://sveve.no/)). <br>
 **Type id**: RescueMe\SMS\Sveve. <br>
 *Service type used**: HTML/GET.<br>
-**HOWTO**: Configuration.
+**HOWTO**: Configuration
