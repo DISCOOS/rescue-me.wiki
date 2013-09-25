@@ -20,5 +20,5 @@ Then,
 This allows Sveve to update RescueMe with SMS delivery status. 
 
 1. Open [Sveve Account Management Console](https://www.sveve.no/SMS/AccountAdm)
-2. 4. Enter URL copied above into `Leveringsrapport`
+2. Enter URL copied above into `Leveringsrapport`
 3. Click `Lagre`
