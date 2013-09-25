@@ -1,3 +1,5 @@
+Definitions used in code and documentation.
+
 ### User
 
 Refers to the useraccount used to login to the system
