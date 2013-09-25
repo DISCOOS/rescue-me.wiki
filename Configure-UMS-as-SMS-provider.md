@@ -1,4 +1,6 @@
-Before you use UMS as a SMS provider for RescueMe, you need a valid account. You need following parameters before you can proceed:
+Before you use UMS as a SMS provider for RescueMe, you need a valid account. 
+
+You need following parameters before you can proceed:
 
 * UMS `User ID`
 * UMS `Company ID`
