@@ -1,4 +1,4 @@
-**NOTE**: Before you use [Sveve](http://www.sveve.no) as a SMS provider for RescueMe, you need a valid account. 
+**NOTE**: Before you can use [Sveve](http://www.sveve.no) as a SMS provider for RescueMe, you [need a valid account](http://sveve.no/basis.jsp) (only in norwegian). 
 
 You need following parameters before you can proceed:
 
