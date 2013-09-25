@@ -8,7 +8,8 @@ Then,
 
 1. Logon to Rescue
 2. Goto System -> Setup
-3. Click `Edit` button on line `Rescue\SMS\Provider`
+3. Click `dropdown button` beside `Edit` on line `Rescue\SMS\Provider`
+4. Select option `Rescue\SMS\Clickatell`
 4. Enter credentials collected above
 5. Copy `callback url`
 6. Click `Save`
@@ -26,4 +27,3 @@ This allows Clickatell to update RescueMe with SMS delivery status.
 ###Customize Sender ID
 
 Clickatell [supports custom Sender ID](http://www.clickatell.com/help-support/developer-apis/sender-id-guide/), but it usually requires a manual approvement process unless you use same number that you used to activated you Clickatell account with. Use [this page](https://central.clickatell.com/account/sender-id/#) to manage custom Sender IDs.
-
