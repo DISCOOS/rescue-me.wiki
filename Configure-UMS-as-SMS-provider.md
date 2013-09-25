@@ -1,4 +1,4 @@
-**NOTE**: Before you use UMS as a SMS provider for RescueMe, you need a valid account. 
+**NOTE**: Before you use [UMS](http://www.umsalert.com/group-alert) as a SMS provider for RescueMe, you [need a valid account](http://www.umscontact.org/demo/contact/uk.php). 
 
 You need following parameters before you can proceed:
 
