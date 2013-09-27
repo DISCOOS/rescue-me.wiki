@@ -6,7 +6,7 @@ You need following parameters before you can proceed:
 
 * UMS `User ID`
 * UMS `Company ID`
-* UMS `Password`
+* UMS `Password` (for web-service, not GAS)
 
 Then,
 
