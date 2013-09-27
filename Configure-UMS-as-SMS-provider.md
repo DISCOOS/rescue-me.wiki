@@ -1,6 +1,4 @@
-**NOTE**: Before you can use [UMS](http://www.umsalert.com/group-alert) as a SMS provider for RescueMe, you [need a valid account](http://www.umscontact.org/demo/contact/uk.php). 
-
-You also need to tell UMS to active UMS web-services, which have another password than the password used with [GAS](http://gas.ums.no) (web-interface).
+**NOTE**: Before you can use [UMS](http://www.umsalert.com/group-alert) as a SMS provider for RescueMe, you [need a valid account](http://www.umscontact.org/demo/contact/uk.php). You also need to tell UMS to active UMS web-services, which have another password than the password used with [GAS](http://gas.ums.no) (web-interface).
 
 You need following parameters before you can proceed:
 
