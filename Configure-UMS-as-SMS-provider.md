@@ -3,7 +3,7 @@
 You need following parameters before you can proceed:
 
 * UMS `Company ID`
-* UMS `Department ID`
+* UMS `Department ID` (not `User ID`)
 * UMS `Password` (for web-service, not GAS)
 
 Then,
