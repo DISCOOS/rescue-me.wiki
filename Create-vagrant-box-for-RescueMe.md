@@ -4,7 +4,7 @@ This procedure describes the creation of a Vagrant box for use with VirtualBox.
 
 Ensure that both [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](http://www.vagrantup.com/downloads) is installed on your machine.
 
-###Creation
+###Procedure
 
 This procedure is the combination of several tutorials out there for creating a Vagrant box. Follow it precisely as described. There are many pitfalls that will make the box useless or difficult to use. 
 
