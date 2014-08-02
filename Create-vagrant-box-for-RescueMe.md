@@ -150,12 +150,18 @@ which will output `package.box` in working directory.
 
 ###Test Vagrant box
 ```
+# Import box
 vagrant box add vagrant-precise64-rescueme /path/to/package.box
+# Create test project
 mkdir -p ~/vagrant-precise64-rescueme-test
 cd ~/vagrant-precise64-rescueme-test
 vagrant init vagrant-precise64-rescueme
+# Start server
 vagrant up
+# Login server
 vagrant ssh
-vagrant halt
+# Remove project
+vagrant destroy
+rm -rf .vagrant Vagrantfile
 ```
 which should be performed without errors of any kind.
