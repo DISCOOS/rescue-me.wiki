@@ -163,5 +163,6 @@ vagrant ssh
 # Remove project
 vagrant destroy
 rm -rf .vagrant Vagrantfile
+vagrant box remove vagrant-precise64-rescueme
 ```
 which should be performed without errors of any kind.
