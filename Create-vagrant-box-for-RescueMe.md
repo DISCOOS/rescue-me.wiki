@@ -154,6 +154,7 @@ sudo nano /etc/apache2/sites-available/rescueme
 ```
 <VirtualHost *:80>
   ServerAdmin webmaster@localhost
+  ServerName rescueme
   DocumentRoot /var/www/rescueme
   <Directory />
     Options FollowSymLinks
