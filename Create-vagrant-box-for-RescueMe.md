@@ -174,8 +174,8 @@ sudo nano /etc/apache2/sites-available/rescueme
     allow from all
   </Directory>
   ErrorLog ${APACHE_LOG_DIR}/rescueme-error.log
-  LogLevel info
-  CustomLog ${APACHE_LOG_DIR}/rescueme-access.log 
+  LogLevel warn
+  CustomLog ${APACHE_LOG_DIR}/rescueme-access.log combined
 </VirtualHost>
 ```
 
