@@ -135,6 +135,50 @@ sudo rm -rf /dev/.udev/
 sudo rm -rf /var/lib/dhcp/*
 ```
 
+Add RescueMe dependencies
+```
+sudo apt-get -y install php5-cli php5-curl php5-intl php-gettext
+```
+
+Enable Apache modules
+```
+sudo a2enmod rewrite
+```
+
+Configure Apache2
+```
+sudo nano /etc/apache2/conf.d/fqdn
+```
+* insert
+```
+ServerName localhost
+```
+
+Configure RescueMe site
+```
+sudo nano /etc/apache2/sites-available/rescueme
+```
+* insert
+```
+<VirtualHost *:80>
+  ServerAdmin webmaster@localhost
+  DocumentRoot /var/www/rescueme
+  <Directory />
+    Options FollowSymLinks
+    AllowOverride None
+  </Directory>
+  <Directory /var/www/rescueme>
+    Options Indexes FollowSymLinks MultiViews
+    AllowOverride Options
+    Order allow,deny
+    allow from all
+  </Directory>
+  ErrorLog ${APACHE_LOG_DIR}/rescueme-error.log
+  LogLevel info
+  CustomLog ${APACHE_LOG_DIR}/rescueme-access.log 
+</VirtualHost>
+```
+
 Compress current image size to save space in the final image (takes several minutes)
 ```
 sudo dd if=/dev/zero of=/EMPTY bs=1M
