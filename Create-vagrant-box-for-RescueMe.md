@@ -156,5 +156,6 @@ cd ~/vagrant-precise64-rescueme-test
 vagrant init vagrant-precise64-rescueme
 vagrant up
 vagrant ssh
+vagrant halt
 ```
 which should be performed without errors of any kind.
