@@ -4,7 +4,7 @@ This procedure describes the creation of a Vagrant box for use with VirtualBox. 
 
 Ensure that both [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](http://www.vagrantup.com/downloads) is installed on your machine.
 
-###Create Virtual Machine**
+###Create Virtual Machine
 
 We are currently using Ubuntu 12.04 LTS in production. Developers should do the same for stability reasons.
 
@@ -14,23 +14,21 @@ We are currently using Ubuntu 12.04 LTS in production. Developers should do the 
 * Enable network adapter 1 and attach it to `NAT` (Vagrant uses this to connect the first time).
 * Attach server install CD 
 
-**Install Ubuntu 12.04 LTS**
+###Install Ubuntu 12.04 LTS
 
-* Boot the machine an follow the instructions
-
-Select following values
+Boot the machine an follow the instructions. Select following values when prompted:
 
 * Default user: `vagrant` with password `vagrant` (convention)
 * Keyboard: `English (US)`
 * Locale: `US`
 * Timezone: `London` (GMT)
 
-Select additional software
+Select following additional software when promped:
 
 * OpenSSH
 * LAMP Server, MySQL root password: `vagrant`
 
-**Post-install configuration**
+###Post-install configuration
 
 Set root password to `vagrant` (convention) with: 
 ```
@@ -179,7 +177,7 @@ sudo dd if=/dev/zero of=/EMPTY bs=1M
 sudo rm -f /EMPTY
 ```
 
-###Package into Vagrant box
+###Package virtual machine into a vagrant box
 The next step is to package the virtual machine into a Vagrant box
 ```
 vagrant package --base vagrant-precise64-rescueme
