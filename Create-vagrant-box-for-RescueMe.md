@@ -4,12 +4,11 @@ This procedure describes the creation of a Vagrant box for use with VirtualBox. 
 
 Ensure that both [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](http://www.vagrantup.com/downloads) is installed on your machine.
 
-###C
+###Create Virtual Machine**
 
+We are currently using Ubuntu 12.04 LTS in production. For stability reasons, developers should do the same.
 
-**Create VirtualBox Virtual Machine for Ubuntu 12.04 LTS**
-
-* Download server install CD (*.iso file)
+* Download [server install](http://releases.ubuntu.com/12.04/) CD (*.iso file)
 * Create a new Virtual Machine with 512MB ram and 100GB Disk with `dynamically allocated differencing storage`
 * Give it the name `vagrant-precise64-rescueme`
 * Enable network adapter 1 and attach it to `NAT` (Vagrant uses this to connect the first time).
@@ -187,7 +186,7 @@ vagrant package --base vagrant-precise64-rescueme
 ```
 which will output `package.box` in working directory.
 
-###Test Vagrant box
+###Test the box
 ```
 # Import box
 vagrant box add vagrant-precise64-rescueme /path/to/package.box
