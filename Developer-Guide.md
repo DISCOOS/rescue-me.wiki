@@ -2,6 +2,4 @@ Welcome to RescueMe Developer Guide. The guide describes common tasks and workfl
 
 ###Tutorials
 * [Localization in RescueMe](Localization)
-* [Create vagrant box for RescueMe](Create vagrant box for RescueMe)
-* [Deploy vagrant box for RescueMe](Deploy vagrant box for RescueMe)
-* [Install vagrant box for RescueMe](Install vagrant box for RescueMe)
+* [Runtime environment for RescueMe](Runtime environment for RescueMe)
