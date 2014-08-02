@@ -2,6 +2,8 @@ RescueMe requires a runtime environment, typically a Linux, Windows or OSX serve
 
 Creating and configuring lightweight, reproducible, and portable development environments is a complex task in it self. Luckily, there is a free and available tool for this also, called [Vagrant](http://www.vagrantup.com/). Vagrant use [base boxes](http://docs.vagrantup.com/v2/boxes.html) containing all the data necessary to import and build a virtualized development environment. 
 
+The guides below describe common developer tasks in a step-by-step manner. 
+
 ###Guides
 
 * [Create vagrant box for RescueMe](Create vagrant box for RescueMe)
