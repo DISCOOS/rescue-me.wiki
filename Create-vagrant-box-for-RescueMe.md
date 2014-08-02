@@ -16,6 +16,7 @@ This procedure is the combination of several tutorials out there for creating a 
 
 * Download server install CD (*.iso file)
 * Create a new Virtual Machine with 512MB ram and 100GB Disk with `dynamically allocated differencing storage`
+* Give it the name `vagrant-precise64-rescueme`
 * Enable network adapter 1 and attach it to `NAT` (Vagrant uses this to connect the first time).
 * Attach server install CD 
 
@@ -140,4 +141,20 @@ sudo dd if=/dev/zero of=/EMPTY bs=1M
 sudo rm -f /EMPTY
 ```
 
-###Provision
+###Package into Vagrant box
+The next step is to package the virtual machine into a Vagrant box
+```
+vagrant package --base vagrant-precise64-rescueme
+```
+which will output `package.box` in working directory.
+
+###Test Vagrant box
+```
+vagrant box add vagrant-precise64-rescueme /path/to/package.box
+mkdir -p ~/vagrant-precise64-rescueme-test
+cd ~/vagrant-precise64-rescueme-test
+vagrant init vagrant-precise64-rescueme
+vagrant up
+vagrant ssh
+```
+which should be performed without errors of any kind.
