@@ -28,9 +28,7 @@ Every PO-file requires the following information
 | Source code charset     | Transl.prop.    | UTF-8
 | Base path*              | Source paths    | `path/to/rescueme/src` in local repository
 | Paths                   | Source paths    | Relative paths to folders in base path
-| Keywords                | Source keywords | `T_` and `T_locale`
-
-*) This path is stored in git. It will break every time another developer changes it.
+| Keywords**              | Source keywords | `T_` and `T_locale`
 
 * Select OK when you are finished entering all required values
 
@@ -38,7 +36,7 @@ Every PO-file requires the following information
 
 * Goto Catalog -> Update from Sources
 
-This will populate the list of localized strings. You will get an error if the base path or any of the paths to folders on the the base path is wrong.
+This will populate the list of localized string
 
 ###Translate all text into given language
 
@@ -48,9 +46,5 @@ The editor sorts all strings not translated yet in the top of the list.
 
 * File -> Save
 
-This will save all changes to the PO-file and generate the binary MO-file in same location as the PO-file. 
-
-**Important**
-
-The gettext layer is not able to read the translations before the MO-file is generated.
+This will save all changes to the PO-file and generate the binary MO-file in same location as the PO-file. The gettext layer is not able to read the translations before the MO-file is generated.
 
