@@ -6,7 +6,7 @@ In RescueMe, only the functions from [php-gettext](https://launchpad.net/php-get
 
 ###Permissible functions
 
-Only these functions to get localized strings. Direct use of other localization functions could escape the control of Rescue locale implementation. 
+Only use these functions to get localized strings. Direct use of other localization functions could escape the control of Rescue locale implementation. 
 
 | Function             |                                                 |
 |----------------------|-------------------------------------------------|
