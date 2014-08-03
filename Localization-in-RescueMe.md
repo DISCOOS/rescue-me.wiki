@@ -70,13 +70,13 @@ Each `domain` contains all localized strings defined as constants. This simplifi
 | common  | Domain shared by all other domains. This domain is loaded for all interfaces. 
 | admin   | Domain loaded for the admin interface.
 | trace   | Domain loaded for the trace interface.
-| sms     | Domain loaded for all interfaces.
+| sms     | Domain loaded when the any interface need to use the SMS subsystem.
 
 Domains are loaded using the function `set_system_locale(string $domain, string $locale)`, which loads the associated `domain` file(s). 
 
 ###PO-files
 
-There is one PO-file for each domain, and each PO-file is associated with a base path and one or several folders relative to this path. 
+There is one PO-file for each translation of a domain. Each PO-file is associated with a base path and one or several folders relative to this path. 
 
 | File          | Folders          |                                                               |
 |---------------|------------------|---------------------------------------------------------------|
