@@ -6,7 +6,7 @@ Each time you change a localized string in a folder associated with the PO-file,
 
 **Important**
 
-There is however one unfortunate shortcoming. The editor only understands absolute base paths, which makes is a little cumbersome for several developers to maintain these files concurrently. Since base paths are stored in each PO-file, any developer attempting to update the PO-file first have to change to a base path which matches the local repository location.
+There is however one unfortunate shortcoming. The editor only understands absolute base paths, which makes is a little cumbersome for several developers to maintain these files concurrently. Since base paths are stored in each PO-file, any developer attempting to update the PO-file first have to [change to a base path](Change PoEdit base path to local repository) which matches the local repository location.
 
 **Note**
 
