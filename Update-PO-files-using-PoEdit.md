@@ -16,7 +16,7 @@ The first time it opens, you are asked for you full name and email address. This
 
 * File -> Catalog Manager
 
-If you haven't created a PoEdit project yet, [you should do so now](Create a PoEdit project).
+If you haven't created a PoEdit project yet, [you should do so now](Create PoEdit projects).
 
 ### Open the PO-file you want to update
 
