@@ -14,10 +14,10 @@ Define a constant with format `DOMAIN_<MODULE>` in `inc/locale.inc.php`, where `
 
 See [Localizing strings in a domain](Localizing string in a domain).
 
-###Create PO-file 
+###Create a PO-file for the domain
 
 Every domain is associated with a PO-file. [Use PoEdit](Translate localized strings with PoEdit) or a similar tool to generate the PO-file automatically from source code in this domain.
 
-###Translate localized strings supported locales
+###Translate localized strings to supported locales
 
 See [Translate localized strings with PoEdit](Translate localized strings with PoEdit).
