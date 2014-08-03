@@ -9,7 +9,7 @@ RescueMe is localized using the [gettext](http://php.net/manual/en/book.gettext.
 
 ###Recommended editor
 
-It is recommended that developers use the free and easy-to-use [PoEdit](http://poedit.net/) to edit PO-files. Windows and OSX users can download the binaries from the PoEdit homepage. Linux users could install directly from source, or install any version available from upstream repositories.
+It is recommended that developers use the free and easy-to-use [PoEdit](http://poedit.net/) to edit PO-files. Windows and OSX users can [download](http://poedit.net/download) the binaries from the PoEdit homepage. Linux users could install directly from source, or install any version available from upstream repositories.
 
 ###File structure in RescueMe
 
