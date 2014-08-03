@@ -6,4 +6,4 @@ Welcome to RescueMe User Guide. The guide describes common tasks and workflows y
 
 ###Guides for operators
 
-* [Brukerveiledning](Brukerveiledning (norwegian)]
+* [Brukerveiledning](Brukerveiledning (norwegian))
