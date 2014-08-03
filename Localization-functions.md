@@ -10,6 +10,6 @@ Only these functions to get localized strings. Direct use of other localization 
 
 | Function             |                                                 |
 |----------------------|-------------------------------------------------|
-| T_(), T_gettext()    | Lookup a message in the current domain
 | set_system_locale()  | Set current domain and system locale 
+| T_()                 | Lookup a message in the current domain
 | T_locale()           | Lookup a message in given domain and locale
