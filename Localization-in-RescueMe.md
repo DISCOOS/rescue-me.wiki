@@ -86,4 +86,4 @@ There is one PO-file for each translation of a domain. Each PO-file is associate
 | common.po     | `locale/domain`  | Common to all domains
 | locales.po    | `locale/locales` | Localized country names
 
-The last file `locales.po` is not currently not defined as a domain, since it is only used by the `RescueMe\Locale` class. This can change in the future if country names becomes a shared resource.
+The last file `locales.po` is currently not defined as a domain, since it is only used by the `RescueMe\Locale` class. This can change in the future if country names becomes a shared resource.
