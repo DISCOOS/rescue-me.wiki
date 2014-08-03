@@ -1,10 +1,14 @@
-Every module in RescueMe which have localized strings, should define a localization domain. Each domain should define all localized strings, which are reusable across the module, as constants. This procedure describes the process of creating one.
+Every module in RescueMe which have localized strings, should define a localization domain. Each domain should define all reusable localized strings as constants. This procedure describes the process of creating one.
 
 ###Create a domain file
 
-A domain file has the format `<module>.domain.php`, where `<module>` is the name of the module. 
+A domain file has the format `<module>.domain.php`, where `<module>` is the module name. 
 
 This file, must, by convention, be located in the folder `module/locale/domain`.
+
+###Register the domain in RescueMe locale
+
+Define a constant with format `DOMAIN_<MODULE>` in `inc/locale.inc.php`, where `<MODULE>` is the module name in capital letters. 
 
 ###Localize strings in the domain
 
