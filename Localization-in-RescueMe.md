@@ -8,7 +8,7 @@ PoEdit is able to analyze source code by looking for all occurrences from a give
 
 The editor stores all localized string and meta information in PO-files, one for each language. Each PO-file is maintained by PoEdit by recursively inspecting source code in at one or more folders relative to a base path. The base path is stored in each PO-file as a custom PO-file parameter, `X-Poedit-Basepath`. 
 
-Each time you change a localized string in a folder associated with the PO-file, you have to click `Update` in the editor. New or modified localized string (identifiers) are detected automatically, and if possible, translated automatically using already translated text. When you click `Save` in the editor. PoEdit generates a [MO-file](https://www.gnu.org/software/gettext/manual/html_node/MO-Files.html#MO-Files) in same locating as the PO-file. 
+Each time you change a localized string in a folder associated with the PO-file, you have to click `Update` in the editor. New or modified localized string (identifiers) are detected automatically, and if possible, translated automatically using already translated text. When you click `Save` in the editor. PoEdit generates a [MO-file](https://www.gnu.org/software/gettext/manual/html_node/MO-Files.html#MO-Files) (binary) in same locating as the PO-file. 
 
 **Important**
 
