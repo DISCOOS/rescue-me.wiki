@@ -6,9 +6,7 @@ See pages [Create vagrant box for RescueMe](Create vagrant box for RescueMe) and
 
 ###Prerequisites
 
-Ensure that both [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](http://www.vagrantup.com/downloads) is installed on your machine, and pull latest changes from GitHub.
-
-This ensures that the [vagrant project file](http://docs.vagrantup.com/v2/vagrantfile/index.html) located in the root folder of RescueMe is updated before vagrant is started.
+Ensure that both [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](http://www.vagrantup.com/downloads) is installed on your machine, and pull latest changes from GitHub. This ensures that the [vagrant project file](http://docs.vagrantup.com/v2/vagrantfile/index.html) located in the root folder of RescueMe is updated before vagrant is started.
 
 ###Start runtime environment
 
