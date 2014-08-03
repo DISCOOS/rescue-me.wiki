@@ -13,3 +13,8 @@ Define a constant with format `DOMAIN_<MODULE>` in `inc/locale.inc.php`, where `
 ###Localize strings in the domain
 
 See [Localizing strings in a domain](Localizing string in a domain).
+
+###Create PO-file and translate localized strings supported locales
+
+Every domain is associated with a PO-file. [Use PoEdit](Translate localized strings with PoEdit) or a similar tool to generate the PO-file automatically from source code in this domain.
+
