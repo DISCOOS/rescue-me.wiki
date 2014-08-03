@@ -2,8 +2,10 @@ RescueMe is localized using the [gettext](http://php.net/manual/en/book.gettext.
 
 ### Guides
 
+* [Localization functions](Localization functions)
 * [Create a localization domain](Create a localization domain)
 * [Localizing strings in a domain](Localizing strings in a domain)
+* [Translate localized strings with PoEdit](Translate localized strings with PoEdit)
 
 ###Recommended editor
 
