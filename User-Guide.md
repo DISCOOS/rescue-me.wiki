@@ -2,6 +2,6 @@ Welcome to RescueMe User Guide. The guide describes common tasks and workflows y
 
 ###Guides for admins
 
-* [SMS Providers](wiki/SMS-Providers)
+* [SMS Providers](SMS Providers)
 
 ###Guides for operators
