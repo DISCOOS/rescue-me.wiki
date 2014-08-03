@@ -1,4 +1,8 @@
-In PoEdit, a PO-file is called a catalog. Follow this guide when you need to create a new PO-file in RescueMe. This is typically required when you have created a new domain or when adding a translation of the default language `en_US` into a new language. The latter would require a a new PO-files for every domain in RescueMe, including the `non-domain` definition of localized language names in `locales.php`.
+Follow this guide when you need to create a new PO-file in RescueMe. This is typically required when you have created a new domain or when adding a translation of the default language `en_US` into a new language. The latter would require a a new PO-files for every domain in RescueMe, including the `non-domain` definition of localized language names in `locales.php`.
+
+**Note**
+
+In PoEdit, a PO-file is called a catalog. 
 
 ###Prerequisites
 
