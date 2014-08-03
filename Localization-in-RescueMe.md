@@ -6,7 +6,7 @@ It is recommended that developers use the free and easy-to-use [PoEdit](http://p
 
 PoEdit is able to analyze source code by looking for all occurrences from a given set of localization functions. The string argument to these functions are the words and sentences which should be localized into other languages. The editor is able to analyze these and present a list of unique words and sentences, which make maintenance easier. RescueMe source code is in English, so the default locale is `en_US`. 
 
-The editor stores all localized string and meta information in PO-files, one for each language. Each PO-file is maintained by PoEdit by recursively inspecting source code in at one or more folders relative to a base path, which is stored in the PO-file as a custom PO-file parameter, `X-Poedit-Basepath`. 
+The editor stores all localized string and meta information in PO-files, one for each language. Each PO-file is maintained by PoEdit by recursively inspecting source code in at one or more folders relative to a base path. The base path is stored in each PO-file as a custom PO-file parameter, `X-Poedit-Basepath`. 
 
 Each time you change a localized string in a folder associated with the PO-file, you have to click `Update`. New or modified localized string (identifiers) are detected, and if possible, automatically translated using already translated text. 
 
