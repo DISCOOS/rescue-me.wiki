@@ -4,7 +4,7 @@ There are both single and plural forms of localization functions. So far, only t
 
 In RescueMe, only the functions from [php-gettext](https://launchpad.net/php-gettext/) compatibility layer should be used. These are all prefixed with `T_`. So if you want to localize using the compatible version of `gettext(string $text)` or `_(string $text)` from the gettext extension, use `T_gettext(string $text)` or `T_(string $text)` from the compatibility layer instead!
 
-Permissible functions
+###Permissible functions
 
 Only these functions to get localized strings. Direct use of other localization functions could escape the control of Rescue locale implementation. 
 
