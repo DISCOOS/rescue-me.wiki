@@ -1,5 +1,10 @@
 RescueMe is localized using the [gettext](http://php.net/manual/en/book.gettext.php) extension. Gettext is a much-used and well-known method of localization, which depends on [*.PO files](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html). For compatibility reason, [php-gettext](https://launchpad.net/php-gettext/) is used in font of the raw gettext extension, which have the same API, and the ability to read MO files ("compiled" PO-files) even when gettext is not compiled in or when appropriate locale is not present on the system.
 
+### Guides
+
+* [Create a localization domain](Create a localization domain)
+* [Update a localization domain](Update a localization domain)
+
 ###Recommended editor
 
 It is recommended that developers use the free and easy-to-use [PoEdit](http://poedit.net/) to edit PO-files. Windows and OSX users can download the binaries from the PoEdit homepage. Linux users could install directly from source, or install any version available from upstream repositories.
@@ -64,12 +69,16 @@ src/sms/locale/
 └── sms.domain.php
 ```
 
-Each `domain` contains all localized strings defined as constants. This simplifies the reuse of common words and sentences throughout the application. There are four domains in total
+###Localization domains
 
-* `common`: Domain shared by all other domains. This domain is loaded for all interfaces.
-* `admin`: Domain loaded for the admin interface.
-* `trace`: Domain loaded for the trace interface.
-* `sms`: Domain loaded for all interfaces.
+Each `domain` contains all localized strings defined as constants. This simplifies the reuse of common words and sentences throughout the application. There are four domains in total:
+
+| Domain  |                                                                               |
+|---------|-------------------------------------------------------------------------------|
+| common  | Domain shared by all other domains. This domain is loaded for all interfaces. 
+| admin   | Domain loaded for the admin interface.
+| trace   | Domain loaded for the trace interface.
+| sms     | Domain loaded for all interfaces.
 
 Domains are loaded using the function `set_system_locale(string $domain, string $locale)`, which loads the associated `domain` file(s). 
 
@@ -78,9 +87,11 @@ Domains are loaded using the function `set_system_locale(string $domain, string 
 There is one PO-file for each domain, and each PO-file is associated with a base path and one or several folders relative to this path. 
 
 | File          | Folders          |                                                               |
-| ------------- |------------------|---------------------------------------------------------------|
+|---------------|------------------|---------------------------------------------------------------|
 | admin.po      | `admin`          | Admin interface
 | trace.po      | `trace`          | Trace interface
 | sms.po        | `sms`            | Shared SMS messages
 | common.po     | `locale/domain`  | Common to all domains
-| locales.po    | `locale/locales` | Localized locale names
+| locales.po    | `locale/locales` | Localized country names
+
+The last file `locales.po` is not currently not defined as a domain, since it is only used by the `RescueMe\Locale` class. This can change in the future if country names becomes a shared resource.
