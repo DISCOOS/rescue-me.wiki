@@ -6,6 +6,7 @@ Ensure that you have [PHP](http://no1.php.net/downloads.php), [php gettext exten
 
 ###Guides
 
+* [Create PoEdit project](Create PoEdit project)
 * [Create PO-files using PoEdit](Create PO-files using PoEdit)
 * [Update PO-files using PoEdit](Update PO-files using PoEdit)
 * [Change PoEdit base path to local repository](Change PoEdit base path to local repository)
