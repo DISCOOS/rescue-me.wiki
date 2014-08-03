@@ -2,7 +2,7 @@
 
 **Note**
 
-In PoEdit, every PO-file is called a catalog. You should create a PoEdit project named `RescueMe` and set the project root to `path/to/rescueme/src` for easy access to all catalogs (PO-files) in RescueMe. See [Create PoEdit project](Create PoEdit project) for more information.
+In PoEdit, every PO-file is called a *catalog*. You should create a PoEdit project named `RescueMe` and set the project root to `path/to/rescueme/src` for easy access to all catalogs (PO-files) in RescueMe. See [Create PoEdit project](Create PoEdit project) for more information.
 
 ###Prerequisites
 
