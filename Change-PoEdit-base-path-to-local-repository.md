@@ -2,7 +2,7 @@ PoEdit have one unfortunate shortcoming. The editor only understands absolute ba
 
 **Note**
 
-You could organize the code effort such that only one developer updates and translates PO-files. This would remove the problem altogether.
+RescueMe developers could organize the code effort such that only one developer updates and translates PO-files. This would remove the problem altogether.
 
 ###Prerequisites
 
