@@ -2,7 +2,7 @@ RescueMe is localized using the [gettext](http://php.net/manual/en/book.gettext.
 
 ###Recommended editor
 
-It is recommended that developers use the free and easy-to-use [PoEdit](http://poedit.net/) to edit PO-files. Windows and OSX users can use download the binaries from the PoEdit homepage. Linux users could install directly from source, or install any version available from upstream repositories using.
+It is recommended that developers use the free and easy-to-use [PoEdit](http://poedit.net/) to edit PO-files. Windows and OSX users can download the binaries from the PoEdit homepage. Linux users could install directly from source, or install any version available from upstream repositories.
 
 PoEdit is able to analyze source code by looking for all occurrences from a given set of localization functions. The string argument to these functions are the words and sentences which should be localized into other languages. The editor is able to analyze these and present a list of unique words and sentences, which make maintenance easier. RescueMe source code is in English, so the default locale is `en_US`. 
 
