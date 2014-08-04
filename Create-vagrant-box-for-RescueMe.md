@@ -132,6 +132,20 @@ Add RescueMe dependencies
 sudo apt-get -y install php5-cli php5-curl php5-intl php-gettext
 ```
 
+Add XDebug support
+```
+sudo apt-get -y install php5-xdebug
+```
+* open `/etc/php5/conf.d/xdebug.ini` and append
+```
+xdebug.remote_enable=on
+xdebug.remote_handler=dbgp
+xdebug.remote_connect_back=on
+xdebug.remote_port=9000
+xdebug.remote_autostart=on
+xdebug.idekey=rescue-me
+```
+
 Enable Apache modules
 ```
 sudo a2enmod rewrite
