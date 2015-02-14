@@ -33,7 +33,7 @@ src/locale/
         ├── locales.mo
         ├── locales.po
 ```
-where `nb_NO` is the Norwegian translation of the admin interface.
+where `nb_NO` is the Norwegian translation of strings in all interfaces.
 
 **Admin interface**
 ```
@@ -47,6 +47,7 @@ src/admin/locale/
         ├── admin.po
 └── translate.json.php
 ```
+where `nb_NO` is the Norwegian translation of the admin interface.
 
 **Trace interface**
 ```
@@ -58,6 +59,7 @@ src/trace/locale/
         ├── trace.mo
         └── trace.po
 ```
+where `nb_NO` is the Norwegian translation of the trace interface.
 
 **SMS messages**
 ```
@@ -69,6 +71,7 @@ src/sms/locale/
         ├── sms.mo
         ├── sms.po
 ```
+where `nb_NO` is the Norwegian translation of the sms interface.
 
 ###Localization domains
 
