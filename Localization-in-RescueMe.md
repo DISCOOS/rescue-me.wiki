@@ -25,41 +25,49 @@ This distinction led to the following localization file structure:
 src/locale/
 ├── domain
 │   └── common.domain.php
-├── locales
-│   └── locales.php
+│   └── locales.domain.php
 └── nb_NO
     └── LC_MESSAGES
-        ├── admin.mo
-        ├── admin.po
         ├── common.mo
         ├── common.po
         ├── locales.mo
         ├── locales.po
-        ├── sms.mo
-        ├── sms.po
-        ├── trace.mo
-        └── trace.po
 ```
-where `nb_NO` is the Norwegian translation of RescueMe.
+where `nb_NO` is the Norwegian translation of the admin interface.
 
 **Admin interface**
 ```
 src/admin/locale/
-├── admin.domain.json
-├── admin.domain.php
+├── domain
+│   └── admin.domain.json
+│   └── admin.domain.php
+└── nb_NO
+    └── LC_MESSAGES
+        ├── admin.mo
+        ├── admin.po
 └── translate.json.php
 ```
 
 **Trace interface**
 ```
 src/trace/locale/
-└── trace.domain.php
+├── domain
+│   └── trace.domain.php
+└── nb_NO
+    └── LC_MESSAGES
+        ├── trace.mo
+        └── trace.po
 ```
 
 **SMS messages**
 ```
 src/sms/locale/
-└── sms.domain.php
+├── domain
+│   └── sms.domain.php
+└── nb_NO
+    └── LC_MESSAGES
+        ├── sms.mo
+        ├── sms.po
 ```
 
 ###Localization domains
