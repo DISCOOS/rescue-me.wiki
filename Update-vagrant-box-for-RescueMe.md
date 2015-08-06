@@ -1,2 +1,44 @@
+Follow this guide when RescueMe requires a new dependency installed on the host system, or if developers need some new development tool pre-installed to make ease the pain of configuring toolchains locally.
+
+##Guide
+1. Open an command line and 
+   ```
+   cd /path/to/rescueme
+   ```
+
+2. Start up current version of `rescueme/precise64` installed locally
+   ```
+   vagrant up
+   ```
+
+3. Log into virtual host 
+   ```
+   vagrant ssh
+   ```
+
+4. **Perform any changes to host**
+   
+   For example
+   ```
+   sudo apt-get install ...
+   ```
+
+5. Prepare virtual host for packaging
+   ```
+   sudo apt-get clean
+   sudo dd if=/dev/zero of=/EMPTY bs=1M && sudo rm -f /EMPTY
+   sudo -s && cat /dev/null > ~/.bash_history && history -c && exit
+
+   ```
+6. Package new version into box
+   ```
+   vagrant package
+   ```
+   which outputs file `package.box` in working directory
+
+7. Deploy new version to Atlas
+   
+   See [Deploy vagrant box for RescueMe](Deploy vagrant box for RescueMe)
+
 ### References
 * [How to create a vagrant base box from an existing one](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one)
