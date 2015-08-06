@@ -22,7 +22,6 @@ Follow this guide when RescueMe requires a new dependency installed on the host 
    ```
    sudo apt-get install ...
    ```
-
 5. Prepare virtual host for packaging
    ```
    sudo apt-get clean
@@ -30,13 +29,36 @@ Follow this guide when RescueMe requires a new dependency installed on the host 
    sudo -s && cat /dev/null > ~/.bash_history && history -c && exit
 
    ```
-6. Package new version into box
+6. Delete all RescueMe databases
+   
+   Hosts in development contains databases that must be deleted before deploy. Use this command 
+   ```
+   mysqlshow -u root -pvagrant
+   ```
+   to verify that only these databases exist
+   ```
+   +--------------------+
+   |     Databases      |
+   +--------------------+
+   | information_schema |
+   | mysql              |
+   | performance_schema |
+   | phpmyadmin         |
+   +--------------------+
+   ```
+   Delete any other databases found with
+   ```
+   mysqladmin -u root -pvagrant drop <database>
+   ```   
+
+
+7. Package new version into box
    ```
    vagrant package
    ```
    which outputs file `package.box` in working directory
 
-7. Deploy new version to Atlas [using this guide](Deploy vagrant box for RescueMe)
+8. Deploy new version to Atlas [using this guide](Deploy vagrant box for RescueMe)
 
 ### References
 * [How to create a vagrant base box from an existing one](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one)
