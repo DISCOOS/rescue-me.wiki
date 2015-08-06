@@ -25,7 +25,9 @@ Follow this guide when RescueMe requires a new dependency installed on the host 
 
 5. Delete all RescueMe databases
    
-   Hosts in development contains databases that must be deleted before deploy. Use this command 
+   Hosts in development contains databases that must be deleted before deploy. 
+
+   Use this command 
    ```
    mysqlshow -u root -pvagrant
    ```
