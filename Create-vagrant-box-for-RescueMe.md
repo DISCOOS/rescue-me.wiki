@@ -10,7 +10,7 @@ We are currently using Ubuntu 12.04 LTS in production. Developers should do the 
 
 * Download [server install](http://releases.ubuntu.com/12.04/) CD (*.iso file)
 * Create a new Virtual Machine with 512MB ram and 100GB Disk with `dynamically allocated differencing storage`
-* Give it the name `vagrant-precise64-rescueme`
+* Give it the name `rescueme-precise64`
 * Enable network adapter 1 and attach it to `NAT` (Vagrant uses this to connect the first time).
 * Attach server install CD 
 
@@ -201,7 +201,7 @@ sudo rm -f /EMPTY
 ###Package virtual machine into a vagrant box
 The next step is to package the virtual machine into a Vagrant box
 ```
-vagrant package --base vagrant-precise64-rescueme
+vagrant package --base rescueme-precise64
 ```
 which will output `package.box` in working directory.
 
@@ -223,3 +223,6 @@ rm -rf .vagrant Vagrantfile
 vagrant box remove vagrant-precise64-rescueme
 ```
 which should be performed without errors of any kind.
+
+###Deploy vagrant box to Atlas
+[Follow this guide](Deploy vagrant box for RescueMe)
