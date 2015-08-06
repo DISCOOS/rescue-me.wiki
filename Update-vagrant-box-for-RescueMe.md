@@ -22,14 +22,8 @@ Follow this guide when RescueMe requires a new dependency installed on the host 
    ```
    sudo apt-get install ...
    ```
-5. Prepare virtual host for packaging
-   ```
-   sudo apt-get clean
-   sudo dd if=/dev/zero of=/EMPTY bs=1M && sudo rm -f /EMPTY
-   sudo -s && cat /dev/null > ~/.bash_history && history -c && exit
 
-   ```
-6. Delete all RescueMe databases
+5. Delete all RescueMe databases
    
    Hosts in development contains databases that must be deleted before deploy. Use this command 
    ```
@@ -51,6 +45,13 @@ Follow this guide when RescueMe requires a new dependency installed on the host 
    mysqladmin -u root -pvagrant drop <database>
    ```   
 
+6. Prepare virtual host for packaging
+   ```
+   sudo apt-get clean
+   sudo dd if=/dev/zero of=/EMPTY bs=1M && sudo rm -f /EMPTY
+   sudo -s && cat /dev/null > ~/.bash_history && history -c && exit
+
+   ```
 
 7. Package new version into box
    ```
