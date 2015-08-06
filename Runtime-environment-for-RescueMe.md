@@ -9,4 +9,4 @@ The guides below describe common developer tasks in a step-by-step manner.
 * [Create vagrant box for RescueMe](Create vagrant box for RescueMe)
 * [Deploy vagrant box for RescueMe](Deploy vagrant box for RescueMe)
 * [Update vagrant box for RescueMe](Update vagrant box for RescueMe)
-* [Start vagrant box for RescueMe](Start vagrant box for RescueMe)
+* [Use vagrant box for RescueMe](Use vagrant box for RescueMe)
