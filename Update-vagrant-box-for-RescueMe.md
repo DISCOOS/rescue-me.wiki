@@ -36,9 +36,7 @@ Follow this guide when RescueMe requires a new dependency installed on the host 
    ```
    which outputs file `package.box` in working directory
 
-7. Deploy new version to Atlas
-   
-   See [Deploy vagrant box for RescueMe](Deploy vagrant box for RescueMe)
+7. Deploy new version to Atlas [using this guide](Deploy vagrant box for RescueMe)
 
 ### References
 * [How to create a vagrant base box from an existing one](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one)
