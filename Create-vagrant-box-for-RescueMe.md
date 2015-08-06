@@ -186,6 +186,12 @@ sudo nano /etc/apache2/sites-available/rescueme
 </VirtualHost>
 ```
 
+Install development tool `myphpadmin`
+```
+sudo apt-get install phpmyadmin
+```
+Follow the instructions. Enter `vagrant` for all passwords.
+
 Compress current image size to save space in the final image (takes several minutes)
 ```
 sudo dd if=/dev/zero of=/EMPTY bs=1M
