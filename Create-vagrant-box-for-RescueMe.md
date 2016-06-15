@@ -131,7 +131,22 @@ Add RescueMe dependencies
 ```
 sudo apt-get -y install php5-cli php5-curl php5-intl php-gettext
 ```
+Edit PHP settings
+* open `/etc/php5/apache2/php.ini` and enter
 
+```
+;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; All runtime environments 
+;;;;;;;;;;;;;;;;;;;;;;;;;;;
+short_open_tag = 1
+date.timezone = <select one from official list>
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; Development runtime environment 
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+phar.readonly = 0
+; RescueMe build scripts requires 'phar://' includes to be enabled if suhosin is enabled
+suhosin.executor.include.whitelist = phar
+```
 Add XDebug support
 ```
 sudo apt-get -y install php5-xdebug
