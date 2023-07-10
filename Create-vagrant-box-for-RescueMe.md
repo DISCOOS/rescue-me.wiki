@@ -213,14 +213,14 @@ sudo dd if=/dev/zero of=/EMPTY bs=1M
 sudo rm -f /EMPTY
 ```
 
-###Package virtual machine into a vagrant box
+### Package virtual machine into a vagrant box
 The next step is to package the virtual machine into a Vagrant box
 ```
 vagrant package --base rescueme-precise64
 ```
 which will output `package.box` in working directory.
 
-###Test the box
+### Test the box
 ```
 # Import box
 vagrant box add vagrant-precise64-rescueme /path/to/package.box
@@ -239,5 +239,5 @@ vagrant box remove vagrant-precise64-rescueme
 ```
 which should be performed without errors of any kind.
 
-###Deploy vagrant box to Atlas
-[Follow this guide](Deploy vagrant box for RescueMe)
+### Deploy vagrant box to Atlas
+[Follow this guide](Deploy-vagrant-box-for-RescueMe)
